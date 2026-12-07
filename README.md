@@ -5,6 +5,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![F1](https://img.shields.io/badge/F1-0.61-22D3EE?style=for-the-badge)
+![Finalist](https://img.shields.io/badge/🏅_Finalist-AI_Bootcamp-FFD700?style=for-the-badge)
 
 Built during an AI Bootcamp, where it reached the finals.
 
@@ -12,7 +13,7 @@ A binary classification project that predicts whether a **Riyadh Season event wi
 
 ## Dataset
 
-1,223 events, 10 columns (provided by the bootcamp).
+1,223 events, 10 columns (provided by the bootcamp, `t30_sold_out.csv`).
 
 | Column | Meaning |
 |---|---|
@@ -40,7 +41,6 @@ A binary classification project that predicts whether a **Riyadh Season event wi
 I checked every column and asked: *do we know its value before the event sells?* Price, capacity, weekend, celebrity, days announced, ad budget, zone and type are all set in advance, so they are safe to use. Only `id` was dropped, because it is just a row number. The model score stays far from 1.00, which supports that there is no leakage.
 
 ## Exploration
-
 
 | | |
 |---|---|
@@ -98,8 +98,4 @@ Data Science · Data Cleaning · Exploratory Data Analysis · Classification · 
 
 ---
 
-Built by **Renad Ahmed**
-
----
-
-Built by **Renad Ahmed**
+Built by **Renad Ahmed** · [LinkedIn](https://www.linkedin.com/in/renad-ahmed05)
