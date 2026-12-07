@@ -7,7 +7,7 @@
 ![F1](https://img.shields.io/badge/F1-0.61-22D3EE?style=for-the-badge)
 ![Finalist](https://img.shields.io/badge/🏅_Finalist-AI_Bootcamp-FFD700?style=for-the-badge)
 
-Built during an AI Bootcamp, where it reached the finals.
+Built during the AI Bootcamp, part of the Ctrl + A Bootcamps by the Computer Club × Tuwaiq Club, where it reached the finals.
 
 A binary classification project that predicts whether a **Riyadh Season event will sell out all its tickets**, using only information known **before** ticket sales start. Organizers could use it to spot events that need extra support (more advertising, a different price or capacity) before selling begins.
 
