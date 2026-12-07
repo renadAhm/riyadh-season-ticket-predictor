@@ -92,6 +92,14 @@ Or open the notebook in Google Colab and run the cells in order. The notebook do
 
 Python · Pandas · scikit-learn · Matplotlib · Seaborn · Google Colab
 
+## Skills
+
+Data Science · Data Cleaning · Exploratory Data Analysis · Classification · Model Evaluation (F1) · Data Leakage Detection
+
+---
+
+Built by **Renad Ahmed**
+
 ---
 
 Built by **Renad Ahmed**
