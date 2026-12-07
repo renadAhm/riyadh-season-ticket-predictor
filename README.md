@@ -41,7 +41,6 @@ I checked every column and asked: *do we know its value before the event sells?*
 
 ## Exploration
 
-> Save your charts into the `images/` folder and replace the file names below.
 
 | | |
 |---|---|
@@ -77,13 +76,13 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Or open the notebook in Google Colab and run the cells in order. Markdown notes in the notebook are in Arabic.
+Or open the notebook in Google Colab and run the cells in order. The notebook downloads the dataset automatically. If it fails, upload `t30_sold_out.csv` when prompted. Markdown notes in the notebook are in Arabic.
 
 ## Project structure
 
 ```
-├── riyadh_season_ticket_predictor.ipynb
-├── data/
+├── t30_sold_out_starter.ipynb
+├── t30_sold_out.csv
 ├── images/
 ├── requirements.txt
 └── README.md
